@@ -1,0 +1,95 @@
+/* Prasad Godse's Icecream — lavender theme */
+:root {
+  --pg-bg: #F3E8FF;
+  --pg-card: #FFFFFF;
+  --pg-ink: #2E1065;
+  --pg-ink-soft: #6B5B95;
+  --pg-accent: #7C3AED;
+  --pg-border: #E9D5FF;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html, body {
+  font-family: 'Inter', system-ui, sans-serif;
+  background-color: var(--pg-bg);
+  color: var(--pg-ink);
+  min-height: 100vh;
+  font-size: 16px;
+  line-height: 1.55;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Fraunces', serif;
+  font-weight: 500;
+  color: var(--pg-ink);
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+
+/* Buttons — Bootstrap-friendly overrides */
+.btn {
+  font-family: 'Inter', sans-serif !important;
+  font-weight: 500 !important;
+  border-radius: 6px !important;
+  padding: 9px 18px !important;
+  font-size: 0.9rem !important;
+  transition: background-color 0.15s ease, border-color 0.15s ease !important;
+}
+
+.btn-primary {
+  background-color: var(--pg-ink) !important;
+  border-color: var(--pg-ink) !important;
+  color: #fff !important;
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+  background-color: var(--pg-accent) !important;
+  border-color: var(--pg-accent) !important;
+  color: #fff !important;
+}
+
+.btn-warning {
+  background-color: var(--pg-accent) !important;
+  border-color: var(--pg-accent) !important;
+  color: #fff !important;
+}
+
+.btn-warning:hover,
+.btn-warning:focus {
+  background-color: #5B21B6 !important;
+  border-color: #5B21B6 !important;
+}
+
+.btn-outline-success {
+  color: var(--pg-ink) !important;
+  border-color: var(--pg-ink) !important;
+  background: transparent !important;
+}
+
+.btn-outline-success:hover {
+  background-color: var(--pg-ink) !important;
+  color: #fff !important;
+}
+
+.pp-section-title {
+  text-align: center;
+  font-family: 'Fraunces', serif !important;
+  font-size: clamp(1.8rem, 4vw, 2.4rem) !important;
+  font-weight: 500 !important;
+  color: var(--pg-ink) !important;
+  margin: 40px 0 24px;
+}
+
+.pp-price {
+  font-weight: 600;
+  color: var(--pg-ink);
+  font-size: 1rem;
+}
